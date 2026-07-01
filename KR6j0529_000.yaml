@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0529/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 十二天供儀軌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1298.xml
+    old_id: T21n1298
+hash: sha256:3cecb09aa5b671741ced8279df7be6eb8d221c207c661d3bab55f6229fa3ceb3

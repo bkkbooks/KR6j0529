@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0529/v1
+canonical_location: https://kanripo.org/bkk/KR6j0529/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十二天供儀軌
+  identifiers:
+    alt_id:
+    - T21n1298
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1298.xml
+    old_id: T21n1298
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0529_000.yaml, hash: 'sha256:3cecb09aa5b671741ced8279df7be6eb8d221c207c661d3bab55f6229fa3ceb3'}
+  - {seq: 1, filename: KR6j0529_001.yaml, hash: 'sha256:2a7c8e6a02001e252f12a73b2561899975ba801583d309ae8a7a5806b61ff1a4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0529_001.markers.yaml, hash: 'sha256:2b93e7844578bd0560e8033d6b2b4c90478382bbe4b48f682f786b2982e410e8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0529_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1608
+  label: 十二天供儀軌合兩所文為軌已出護摩軌
+  type: juan
+  level: 1
+hash: sha256:736c82e1514c6e4132cf66d2c03463c0491457dfb6b9f559db7ed0219d2f05de
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
