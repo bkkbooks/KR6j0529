@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0529_000.yaml, hash: 'sha256:3cecb09aa5b671741ced8279df7be6eb8d221c207c661d3bab55f6229fa3ceb3'}
-  - {seq: 1, filename: KR6j0529_001.yaml, hash: 'sha256:2a7c8e6a02001e252f12a73b2561899975ba801583d309ae8a7a5806b61ff1a4'}
+  - {seq: 1, filename: KR6j0529_001.yaml, hash: 'sha256:5e5e959e47e88282db37936371f17ee589d147cf3417bd4aa3594050525df2e5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0529_001.markers.yaml, hash: 'sha256:2b93e7844578bd0560e8033d6b2b4c90478382bbe4b48f682f786b2982e410e8'}
+  - {seq: 0, role: markers, filename: assets/KR6j0529_000.markers.yaml, hash: 'sha256:b1af7b8cd4c69e046471a6689877635154216aecada9c316f8a177db0e209970'}
+  - {seq: 1, role: markers, filename: assets/KR6j0529_001.markers.yaml, hash: 'sha256:53d0de0a8e83a269623d178770ac8a01366648a1e0132c37569635e8afe255e0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 十二天供儀軌合兩所文為軌已出護摩軌
   type: juan
   level: 1
-hash: sha256:736c82e1514c6e4132cf66d2c03463c0491457dfb6b9f559db7ed0219d2f05de
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4b7cbc9960018b6ff6fff418f87b225beb215f4eeae0f11e588e14c0dc41ec03
